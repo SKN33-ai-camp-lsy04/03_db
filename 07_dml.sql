@@ -152,7 +152,7 @@ values(100,
 select * from tbl_menu;
 
 replace into tbl_menu
-values(100,
+values(menu
        '소주맛커피',
         5000,
        8,
